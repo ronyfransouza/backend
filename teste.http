@@ -1,0 +1,15 @@
+POST http://localhost/produtos/cliente.php
+Content-Type: application/json
+
+{
+    "nome": "João",
+    "sobrenome": "Silva",
+    "email": "joao.85d@example.com",
+    "telefone": "111234-678"
+}
+
+###
+GET http://localhost/produtos/cliente.php
+
+###
+GET http://localhost/produtos/cliente.php?id=18
